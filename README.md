@@ -72,3 +72,6 @@ The code stays simple on purpose — here's what to set up before going live: Th
 
 **Is there an SDK I should install first?**  
 No. `src/infrai_errors.ts` reaches `errors.capture` over plain HTTP, which is why the whole setup is `npx tsx` plus one environment variable. For a edtech error tracking example that is the entire dependency story.
+
+**Is this meant to be a library?**  
+No — it is a worked example. Lift the parts you need rather than depending on it.
